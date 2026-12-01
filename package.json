@@ -1,0 +1,24 @@
+{
+  "name": "elm-superstep-ai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Build and test tooling for the-sett/elm-superstep-ai",
+  "license": "BSD-3-Clause",
+  "packageManager": "pnpm@9.15.9",
+  "scripts": {
+    "preview": "elm-doc-preview",
+    "check": "./check.sh",
+    "test": "./test.sh"
+  },
+  "devDependencies": {
+    "elm": "0.19.1-6",
+    "elm-doc-preview": "^6.0.1",
+    "elm-test": "0.19.1-revision12",
+    "puppeteer-core": "^24.43.1"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "elm"
+    ]
+  }
+}
