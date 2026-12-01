@@ -2,9 +2,7 @@
     "type": "application",
     "source-directories": [
         "src",
-        "../src",
-        "../../elm-superstep/src",
-        "../../elm-superstep/examples/src"
+        "../src"
     ],
     "elm-version": "0.19.1",
     "dependencies": {
@@ -15,7 +13,8 @@
             "elm/http": "2.0.0",
             "elm/json": "1.1.4",
             "elm/time": "1.0.0",
-            "the-sett/elm-ai": "1.0.0"
+            "the-sett/elm-ai": "1.0.0",
+            "the-sett/elm-superstep": "1.0.0"
         },
         "indirect": {
             "elm/bytes": "1.0.8",

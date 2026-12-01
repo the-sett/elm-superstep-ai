@@ -11,8 +11,7 @@ cd "$(dirname "$0")"
 mkdir -p ../build/host
 ../node_modules/.bin/elm make src/Example/Host.elm --output=../build/host/index.html
 
-# The provider emulation endpoints live with the providers, in elm-ai.
-python3 ../../elm-ai/mock-llm-server.py &
+python3 mock-llm-server.py &
 MOCK_PID=$!
 trap 'kill $MOCK_PID 2>/dev/null' EXIT
 

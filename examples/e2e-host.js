@@ -6,7 +6,7 @@
  *
  * Prerequisites (what host.sh starts, plus the build), from examples/:
  *   ../node_modules/.bin/elm make src/Example/Host.elm --output=../build/host/index.html
- *   python3 ../../elm-ai/mock-llm-server.py   # port 9000
+ *   python3 mock-llm-server.py   # port 9000
  *   python3 -m http.server 8080 --directory ../build/host
  *
  * Usage: node e2e-host.js [screenshot-dir]

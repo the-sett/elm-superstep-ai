@@ -53,7 +53,7 @@ the provider rejected: both are `Permanent`, and the reason is written in the
 same form for both, the status and the error's message. Code that must treat
 them differently reads `Ai.Types.kind` of the `Ai.Types.Error` in the
 interpreter, before the error is converted, and so does not use `perform` for
-that call. A node built by this package cannot pause on such a failure: its
+that call. A node built by this package cannot pause on such a failure: a
 failure it recognises can only fail the activation, and it does not support
 resumption.
 
@@ -126,11 +126,6 @@ decoded.
 
 ## Develop
 
-`elm.json` is an **application** with `../elm-superstep/src` and
-`../elm-ai/src` as source directories until both are published, because a
-package `elm.json` cannot name source directories. On publication it becomes a
-package that depends on the two by name.
-
 Tooling is pnpm, pinned in `package.json` (`packageManager`), so
 `corepack pnpm …` works without a global install. The one dependency allowed to
 run an install script is `elm`, which fetches its binary
@@ -152,9 +147,10 @@ pnpm preview    # elm-doc-preview on http://localhost:8000, live-reloading
                 # (pnpm preview --no-browser --port 8123 to pass flags)
 ```
 
-`examples/` holds `Example.Host`, a browser application that runs
-`elm-superstep`'s `Example.Research` workflow through a chat model chosen from
-a dropdown. There are seven, all sent to `elm-ai`'s `mock-llm-server.py`:
+`examples/` holds `Example.Host`, a browser application that runs the
+`Example.Research` workflow (copied from `elm-superstep`'s examples) through a
+chat model chosen from a dropdown. There are seven, all sent to
+`examples/mock-llm-server.py`:
 `Ai.Mock`'s own format, and six providers' wire protocols. Its interpreter
 classifies failed calls with `classify`, and the workflow's retry policies
 decide what is retried.

@@ -1,8 +1,0 @@
-{
-    "name": "the-sett/elm-superstep-ai",
-    "summary": "elm-ai plugged into elm-superstep: failure classification, services, chat nodes",
-    "version": "1.0.0",
-    "exposed-modules": [
-        "Superstep.Ai"
-    ]
-}
